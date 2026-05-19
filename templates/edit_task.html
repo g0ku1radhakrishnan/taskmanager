@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Task</title>
+  <link rel="stylesheet" href="{% static 'app/style.css' %}">
+</head>
+<body>
+
+<h2>Edit Task</h2>
+
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit" class="btn btn-edit">Save Changes</button>
+  <a href="{% url 'task_list' %}">Cancel</a>
+</form>
+
+</body>
+</html>

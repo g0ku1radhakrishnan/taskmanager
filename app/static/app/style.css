@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 { color: #333; }
+
+.add-form input {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.add-form button {
+    background: #4CAF50;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task.done { opacity: 0.5; }
+.task.done .task-title { text-decoration: line-through; }
+
+.task-title {
+    flex: 1;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 5px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-edit   { background: #3498db; color: white; text-decoration: none; }
+.btn-delete { background: #e74c3c; color: white; }
+.btn-toggle { background: #95a5a6; color: white; }
+.btn-toggle.done { background: #2ecc71; }
+
+.messages p {
+    padding: 8px 12px;
+    border-radius: 4px;
+    background: #d4edda;
+    color: #155724;
+}
